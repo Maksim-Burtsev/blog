@@ -1,6 +1,6 @@
 ---
 date: 2026-12-01
-url:
+url: https://www.linkedin.com/feed/update/urn:li:activity:7533278909891768320/
 media: image
 ---
 

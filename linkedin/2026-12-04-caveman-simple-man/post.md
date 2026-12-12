@@ -1,6 +1,6 @@
 ---
 date: 2026-12-04
-url:
+url: https://www.linkedin.com/feed/update/urn:li:activity:7534359693713072128/
 media: text
 ---
 
@@ -17,4 +17,4 @@ Three takeaways:
 2. Most models won't say there's nothing left to improve. Ask what else to try and they'll invent edge cases or loop back.
 3. Autonomy without understanding just burns time and tokens in the wrong direction.
 
-How do you catch yourself burning agent hours on something that isn't worth optimizing?
+How do you catch yourself burning agent hours and tokens on something that isn't worth optimizing?

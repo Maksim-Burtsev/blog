@@ -1,6 +1,6 @@
 ---
 date: 2026-12-03
-url:
+url: https://www.linkedin.com/feed/update/urn:li:activity:7534001020801134592/
 media: video
 ---
 
@@ -14,6 +14,6 @@ But capability isn't what fascinates me about the new Google models. It's how th
 - They don't respond to every request with a wall of text.
 - I even caught Neon cracking a joke a couple of times.
 
-After a year of reading AI slop, it feels like a breath of fresh air. Definitely the biggest comeback of the year in the AI race, at least for me.
+After a year of reading AI slop it feels like a breath of fresh air. Definitely the biggest comeback of the year in the AI race, at least for me.
 
 What's the coolest thing you've seen or built with Neon so far?
